@@ -9,7 +9,7 @@
 
 </div>
 
-```yaml
+```text
 profile:
   focus: defensive security, Linux, and privacy-first tools
   building: small utilities that make security easier to understand
@@ -31,3 +31,4 @@ profile:
 ---
 
 *Understand the signal. Check the context. Fix the cause.*
+
