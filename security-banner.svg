@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Defensive security, Linux, privacy-first tools</title>
+  <desc id="desc">A dark terminal-inspired banner with a subtle grid and green network traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07141b"/>
+      <stop offset="1" stop-color="#102b31"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8ec9b0" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="trace" x1="0" x2="1">
+      <stop offset="0" stop-color="#42d392" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#42d392" stop-opacity=".8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <path d="M640 0v74h116v52h112v-34h128v64h204M716 300v-54h102v-42h140v38h146" fill="none" stroke="url(#trace)" stroke-width="2"/>
+  <path d="M935 0v38h82v27h90M1070 300v-37h72v-28h58" fill="none" stroke="#70e5b2" stroke-opacity=".35" stroke-width="2"/>
+  <g fill="#83efbd">
+    <circle cx="640" cy="74" r="4"/><circle cx="756" cy="126" r="4"/><circle cx="868" cy="92" r="4"/>
+    <circle cx="996" cy="156" r="4"/><circle cx="716" cy="246" r="4"/><circle cx="958" cy="204" r="4"/>
+    <circle cx="935" cy="38" r="4"/><circle cx="1107" cy="65" r="4"/><circle cx="1070" cy="263" r="4"/>
+  </g>
+  <rect x="64" y="58" width="6" height="184" rx="3" fill="#42d392"/>
+  <text x="96" y="105" fill="#91a6a8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="4">SONATAOFSIN / DEFENSIVE TOOLING</text>
+  <text x="96" y="164" fill="#ecf5f2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700">DEFEND · BUILD · LEARN</text>
+  <text x="98" y="207" fill="#a8c4bd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Cybersecurity  /  Linux  /  Privacy-first tools</text>
+  <text x="98" y="244" fill="#42d392" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">$ make security understandable</text>
+</svg>
+
