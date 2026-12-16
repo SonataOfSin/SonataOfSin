@@ -44,11 +44,13 @@ This list refreshes weekly from public GitHub repository activity. The scheduled
 <!-- RECENT-PROJECTS:START -->
 | Repository | Description | Updated |
 |---|---|---|
-| [ai-prompt-injection-playground](https://github.com/SonataOfSin/ai-prompt-injection-playground) | Local prompt injection and RAG trust boundary demo | Initial list; scheduled refresh pending |
-| [ai-red-team-mini-harness](https://github.com/SonataOfSin/ai-red-team-mini-harness) | YAML driven local test harness for AI application security | Initial list; scheduled refresh pending |
-| [agent-permission-sandbox](https://github.com/SonataOfSin/agent-permission-sandbox) | Test AI tool permission boundaries with mock actions | Initial list; scheduled refresh pending |
-| [rag-poisoning-lab](https://github.com/SonataOfSin/rag-poisoning-lab) | Explore untrusted documents and retrieval poisoning in a toy RAG app | Initial list; scheduled refresh pending |
-| [llm-output-safety-checker](https://github.com/SonataOfSin/llm-output-safety-checker) | Check sample LLM outputs for unsafe rendering and execution risks | Initial list; scheduled refresh pending |
+| [Portfolio](https://github.com/SonataOfSin/Portfolio) | portfolio | 2026-12-15 |
+| [synthetic-data-leak-detector](https://github.com/SonataOfSin/synthetic-data-leak-detector) | Detect synthetic canary values in local AI responses | 2026-12-15 |
+| [llm-output-safety-checker](https://github.com/SonataOfSin/llm-output-safety-checker) | Check sample LLM outputs for unsafe rendering and execution risks | 2026-12-15 |
+| [rag-poisoning-lab](https://github.com/SonataOfSin/rag-poisoning-lab) | Explore untrusted documents and retrieval poisoning in a toy RAG app | 2026-12-15 |
+| [agent-permission-sandbox](https://github.com/SonataOfSin/agent-permission-sandbox) | Test AI tool permission boundaries with mock actions | 2026-12-15 |
+
+*Last refreshed: 2026-12-16 16:48 UTC.*
 <!-- RECENT-PROJECTS:END -->
 
 ## Toolkit
