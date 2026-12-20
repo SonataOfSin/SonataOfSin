@@ -6,6 +6,7 @@
 <img src="https://img.shields.io/badge/Rust-454145?style=flat-square&logo=rust&logoColor=F0ECE7" alt="Rust" />
 <img src="https://img.shields.io/badge/Linux-454145?style=flat-square&logo=linux&logoColor=F0ECE7" alt="Linux" />
 <img src="https://img.shields.io/badge/Focus-Defensive%20Security-766761?style=flat-square" alt="Defensive security" />
+<a href="https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard"><img src="https://img.shields.io/badge/Omarchy%20Plugins-ClipGuard%20Listed-2da44e?style=flat-square" alt="ClipGuard listed on Omarchy Plugins" /></a>
 
 </div>
 
@@ -20,7 +21,7 @@ profile:
 
 | Project | What it does |
 |---|---|
-| [ClipGuard](https://github.com/SonataOfSin/omarchy-clipguard) | Watches the clipboard locally for exposed secrets and can clear them. |
+| [ClipGuard](https://github.com/SonataOfSin/omarchy-clipguard) | Watches the clipboard locally for exposed secrets and verifies selection clears. ([Listed on Omarchy Plugins](https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard)) |
 | [OmaCleaner](https://github.com/SonataOfSin/omacleaner) | Linux maintenance utility with storage analysis and defensive checks. |
 | [Cyber Projects](https://github.com/SonataOfSin/cyber_projects) | Seven beginner-friendly tools for file integrity, log review, secret scanning, permissions, HTTP headers, password-strength signals, and URL triage. |
 
@@ -55,13 +56,13 @@ This list refreshes weekly from public GitHub repository activity. The scheduled
 <!-- RECENT-PROJECTS:START -->
 | Repository | Description | Updated |
 |---|---|---|
+| [omacleaner](https://github.com/SonataOfSin/omacleaner) | Linux maintenance utility with storage analysis, safe cleanup, and defensive checks for Omarchy 4 | 2026-12-20 |
+| [omarchy-clipguard](https://github.com/SonataOfSin/omarchy-clipguard) | Offline Wayland clipboard secret-leak guard, verified auto-scrub countdown bar widget, and ephemeral runtime vault for Omarchy 4 | 2026-12-20 |
 | [ferrite-vault](https://github.com/SonataOfSin/ferrite-vault) | Authenticated file encryption vault in Rust implementing RFC 8439 ChaCha20-Poly1305 AEAD and PBKDF2-HMAC-SHA256 | 2026-12-18 |
 | [jwt-oauth-auditor](https://github.com/SonataOfSin/jwt-oauth-auditor) | Offline JWT and OAuth 2.0 security auditor for algorithm confusion, claim validation gaps, and PKCE flow checks | 2026-12-18 |
 | [wirewatch-ids](https://github.com/SonataOfSin/wirewatch-ids) | Zero-dependency Rust packet inspection and DNS tunneling detection engine for offline PCAP captures | 2026-12-18 |
-| [pcap-beacon-hunter](https://github.com/SonataOfSin/pcap-beacon-hunter) | Binary PCAP parser and network anomaly detector for port scans, ARP spoofing, and periodic C2 beaconing | 2026-12-18 |
-| [Portfolio](https://github.com/SonataOfSin/Portfolio) | portfolio | 2026-12-15 |
 
-*Last refreshed: 2026-12-18 09:15 UTC.*
+*Last refreshed: 2026-12-20 12:37 UTC.*
 <!-- RECENT-PROJECTS:END -->
 
 ## Toolkit
