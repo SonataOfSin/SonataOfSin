@@ -100,6 +100,8 @@ def clean_cell(value: str) -> str:
 
 
 def is_security_repo(repo: dict) -> bool:
+    if (repo.get("name") or "").lower() == "portfolio":
+        return False
     topics = set(repo.get("topics") or [])
     if topics & SECURITY_TOPICS:
         return True
