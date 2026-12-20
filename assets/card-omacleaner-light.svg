@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="174" viewBox="0 0 584 174" role="img" aria-label="OmaCleaner — Linux storage analyzer and system maintenance tool with locked Cargo builds, critical-package shields, and Polkit privilege gates.">
+  <rect x="0.75" y="0.75" width="582.5" height="172.5" rx="12" fill="#faf8f5" stroke="#dcd4cb" stroke-width="1.5"/>
+  <rect x="0.75" y="26" width="3.5" height="122" rx="1.75" fill="#b8542c"/>
+
+  <!-- Header row -->
+  <text x="24" y="38" fill="#1d1b1e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" letter-spacing="-0.2">OmaCleaner</text>
+
+  <g transform="translate(418.0, 19)">
+    <rect x="0" y="0" width="142.0" height="24" rx="12" fill="#f2e5dc"/>
+    <circle cx="13" cy="12" r="3" fill="#9c5a3c"/>
+    <text x="78.0" y="16" fill="#9c5a3c" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">In Review #18220</text>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="74" fill="#5c544e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Linux storage analyzer and system maintenance tool with locked</text>
+  <text x="24" y="96" fill="#5c544e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Cargo builds, critical-package shields, and Polkit privilege gates.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="122" x2="560" y2="122" stroke="#e7e0d8" stroke-width="1"/>
+
+  <!-- Footer metadata -->
+  <circle cx="30" cy="146" r="4.5" fill="#b8542c"/>
+  <text x="42" y="150" fill="#1d1b1e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Rust</text>
+  <text x="96" y="150" fill="#5c544e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">· GTK4 · Polkit · Quickshell</text>
+
+  <rect x="431.5" y="134" width="128.5" height="22" rx="5" fill="#efeae3" stroke="#dcd4cb" stroke-width="1"/>
+  <text x="495.8" y="149" fill="#5c544e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">Omarchy 4 · MIT</text>
+</svg>

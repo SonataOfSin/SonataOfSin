@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="174" viewBox="0 0 584 174" role="img" aria-label="ferrite-vault — Authenticated file encryption vault binding a 41-byte AAD header with constant-time MAC checks and volatile stack key zeroization.">
+  <rect x="0.75" y="0.75" width="582.5" height="172.5" rx="12" fill="#faf8f5" stroke="#dcd4cb" stroke-width="1.5"/>
+  <rect x="0.75" y="26" width="3.5" height="122" rx="1.75" fill="#b8542c"/>
+
+  <!-- Header row -->
+  <text x="24" y="38" fill="#1d1b1e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" letter-spacing="-0.2">ferrite-vault</text>
+
+  <g transform="translate(460.0, 19)">
+    <rect x="0" y="0" width="100.0" height="24" rx="12" fill="#e1efe8"/>
+    <circle cx="13" cy="12" r="3" fill="#23744d"/>
+    <text x="57.0" y="16" fill="#23744d" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">CI Passing</text>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="74" fill="#5c544e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Authenticated file encryption vault binding a 41-byte AAD header</text>
+  <text x="24" y="96" fill="#5c544e" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">with constant-time MAC checks and volatile stack key zeroization.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="122" x2="560" y2="122" stroke="#e7e0d8" stroke-width="1"/>
+
+  <!-- Footer metadata -->
+  <circle cx="30" cy="146" r="4.5" fill="#b8542c"/>
+  <text x="42" y="150" fill="#1d1b1e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Rust</text>
+  <text x="96" y="150" fill="#5c544e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">· zero-dep · ChaCha20-Poly1305</text>
+
+  <rect x="417.3" y="134" width="142.7" height="22" rx="5" fill="#efeae3" stroke="#dcd4cb" stroke-width="1"/>
+  <text x="488.6" y="149" fill="#5c544e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">RFC 8439 · PBKDF2</text>
+</svg>

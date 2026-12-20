@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="174" viewBox="0 0 584 174" role="img" aria-label="wirewatch-ids — Zero-dependency packet inspection engine detecting high-entropy DNS tunneling, pointer loops, SYN floods, and cleartext credentials.">
+  <rect x="0.75" y="0.75" width="582.5" height="172.5" rx="12" fill="#151417" stroke="#2e2a30" stroke-width="1.5"/>
+  <rect x="0.75" y="26" width="3.5" height="122" rx="1.75" fill="#dea584"/>
+
+  <!-- Header row -->
+  <text x="24" y="38" fill="#efeae4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" letter-spacing="-0.2">wirewatch-ids</text>
+
+  <g transform="translate(460.0, 19)">
+    <rect x="0" y="0" width="100.0" height="24" rx="12" fill="#192620"/>
+    <circle cx="13" cy="12" r="3" fill="#6ea388"/>
+    <text x="57.0" y="16" fill="#6ea388" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" text-anchor="middle">CI Passing</text>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="74" fill="#a39a93" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Zero-dependency packet inspection engine detecting high-entropy</text>
+  <text x="24" y="96" fill="#a39a93" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">DNS tunneling, pointer loops, SYN floods, and cleartext credentials.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="122" x2="560" y2="122" stroke="#242126" stroke-width="1"/>
+
+  <!-- Footer metadata -->
+  <circle cx="30" cy="146" r="4.5" fill="#dea584"/>
+  <text x="42" y="150" fill="#efeae4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Rust</text>
+  <text x="96" y="150" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">· zero-dep · safe slice parser</text>
+
+  <rect x="431.5" y="134" width="128.5" height="22" rx="5" fill="#211e24" stroke="#2e2a30" stroke-width="1"/>
+  <text x="495.8" y="149" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">RFC 1035 · PCAP</text>
+</svg>

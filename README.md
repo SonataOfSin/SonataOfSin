@@ -1,105 +1,96 @@
 <div align="center">
-
-<img src="security-banner.svg" alt="SonataOfSin — Defensive Security, Linux, Applied Cryptography" width="100%" />
-
-<br /><br />
-
-<a href="https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard"><img src="https://img.shields.io/badge/Omarchy%20Plugins-ClipGuard%20Verified-6ea388?style=flat-square" alt="ClipGuard verified on Omarchy Plugins" /></a>
-<a href="https://sonataofsin.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-sonataofsin.github.io-393332?style=flat-square" alt="Portfolio website" /></a>
-<img src="https://img.shields.io/badge/Python-454145?style=flat-square&logo=python&logoColor=F0ECE7" alt="Python" />
-<img src="https://img.shields.io/badge/Rust-454145?style=flat-square&logo=rust&logoColor=F0ECE7" alt="Rust" />
-<img src="https://img.shields.io/badge/Linux-454145?style=flat-square&logo=linux&logoColor=F0ECE7" alt="Linux" />
-<img src="https://img.shields.io/badge/Focus-Defensive%20Security-766761?style=flat-square" alt="Defensive security" />
-
-<br /><br />
-
-<img src="assets/focus-cards.svg" alt="Snapshot: ClipGuard published, 13 security repositories, Python and Rust local-first stack" width="100%" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <img src="assets/hero-light.svg" alt="Nika Chigladze (@SonataOfSin) — Cybersecurity engineering student building local-first Linux tools, packet inspection engines, and RFC-verified crypto in Rust and Python" width="100%" />
+  </picture>
 </div>
 
-<br />
+<p align="center">
+  <a href="https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard"><img src="https://img.shields.io/badge/Omarchy%20Plugins-ClipGuard%20Verified-23744d?style=flat-square" alt="ClipGuard verified on Omarchy Plugins" /></a>&nbsp;
+  <a href="https://sonataofsin.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-sonataofsin.github.io-393332?style=flat-square" alt="Portfolio website" /></a>&nbsp;
+  <a href="https://github.com/SonataOfSin?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Public%20Work-454145?style=flat-square" alt="Public repositories" /></a>
+</p>
 
-I study cybersecurity by building small, local-first tools in **Python** and **Rust** with minimal dependencies, strict tests, and clear threat models. Most of my work focuses on Linux desktop security, offline packet analysis, applied cryptography, and AI application red teaming.
+## Linux desktop security
 
----
+Desktop tools built for Wayland and Omarchy 4 with unprivileged runtime boundaries, explicit user consent, and automated test suites.
 
-## Flagship tools
+<p align="center">
+  <a href="https://github.com/SonataOfSin/omarchy-clipguard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clipguard-dark.svg" /><img src="assets/card-clipguard-light.svg" width="49%" alt="ClipGuard — Offline Wayland clipboard secret-leak guard" /></picture></a>&nbsp;
+  <a href="https://github.com/SonataOfSin/omacleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-omacleaner-dark.svg" /><img src="assets/card-omacleaner-light.svg" width="49%" alt="OmaCleaner — Linux storage analyzer and system maintenance utility" /></picture></a>
+</p>
 
-| Project | Stack | Status | What it does |
-|---|---|---|---|
-| [**ClipGuard**](https://github.com/SonataOfSin/omarchy-clipguard) | Python · QML | [**Listed & Verified**](https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard) | Watches Wayland clipboard locally for leaked secrets, verifies targeted selection clears, purges history, and keeps an encrypted RAM-keyed scratch vault. |
-| [**OmaCleaner**](https://github.com/SonataOfSin/omacleaner) | Rust · GTK4 | [In Review #18220](https://github.com/omacom/omarchy-plugin-marketplace/issues/18220) | Linux maintenance utility with storage analysis, safe cleanup workflows, locked dependency builds, and defensive checks for Omarchy 4. |
-| [**Cyber Projects**](https://github.com/SonataOfSin/cyber_projects) | Python | MIT · CI | Seven standalone CLI tools covering file integrity, log review, secret scanning, file permissions, HTTP headers, password signals, and URL triage. |
-
-> Install ClipGuard on Omarchy 4:
-> ```sh
-> omarchy plugin add https://github.com/SonataOfSin/omarchy-clipguard.git --enable
-> ```
-
----
+```sh
+# Install ClipGuard on Omarchy 4 (listed & verified on omarchyplugins.com)
+omarchy plugin add https://github.com/SonataOfSin/omarchy-clipguard.git --enable
+```
 
 ## Network & AppSec engineering
 
-Zero-bloat tools written to practice wire-level protocol parsing, anomaly detection, and authenticated encryption from RFC specifications.
+Zero-dependency implementations written from wire-format and IETF specifications to study protocol parsing, statistical detection, and authenticated encryption.
 
-| Project | Stack | CI | Focus |
-|---|---|---|---|
-| [**wirewatch-ids**](https://github.com/SonataOfSin/wirewatch-ids) | Rust | ![CI](https://github.com/SonataOfSin/wirewatch-ids/actions/workflows/ci.yml/badge.svg) | Bounds-checked PCAP and RFC 1035 DNS decoder flagging high-entropy DNS tunneling, SYN floods, and cleartext credentials. |
-| [**ferrite-vault**](https://github.com/SonataOfSin/ferrite-vault) | Rust | ![CI](https://github.com/SonataOfSin/ferrite-vault/actions/workflows/ci.yml/badge.svg) | Authenticated file vault implementing RFC 8439 ChaCha20-Poly1305 AEAD, PBKDF2-HMAC-SHA256, header AAD binding, and key zeroization. |
-| [**pcap-beacon-hunter**](https://github.com/SonataOfSin/pcap-beacon-hunter) | Python | ![CI](https://github.com/SonataOfSin/pcap-beacon-hunter/actions/workflows/ci.yml/badge.svg) | Binary libpcap reader and stateful detector for TCP SYN sweeps, stealth flag probes, ARP spoofing, and jittered C2 beaconing. |
-| [**jwt-oauth-auditor**](https://github.com/SonataOfSin/jwt-oauth-auditor) | Python | ![CI](https://github.com/SonataOfSin/jwt-oauth-auditor/actions/workflows/ci.yml/badge.svg) | Offline RFC 8725 JWT and RFC 7636 OAuth 2.0 PKCE auditor checking key confusion, `jku`/`kid` injection vectors, and flow downgrades. |
+<p align="center">
+  <a href="https://github.com/SonataOfSin/wirewatch-ids"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wirewatch-ids-dark.svg" /><img src="assets/card-wirewatch-ids-light.svg" width="49%" alt="wirewatch-ids — Rust packet inspection and DNS tunneling engine" /></picture></a>&nbsp;
+  <a href="https://github.com/SonataOfSin/ferrite-vault"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ferrite-vault-dark.svg" /><img src="assets/card-ferrite-vault-light.svg" width="49%" alt="ferrite-vault — Rust RFC 8439 ChaCha20-Poly1305 AEAD file vault" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/SonataOfSin/pcap-beacon-hunter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pcap-beacon-hunter-dark.svg" /><img src="assets/card-pcap-beacon-hunter-light.svg" width="49%" alt="pcap-beacon-hunter — Python binary PCAP and C2 beacon detector" /></picture></a>&nbsp;
+  <a href="https://github.com/SonataOfSin/jwt-oauth-auditor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jwt-oauth-auditor-dark.svg" /><img src="assets/card-jwt-oauth-auditor-light.svg" width="49%" alt="jwt-oauth-auditor — Offline RFC 8725 JWT and PKCE S256 auditor" /></picture></a>
+</p>
 
----
+## Codebase telemetry
 
-## AI security labs
+Self-hosted language breakdown and security push feed refreshed weekly via GitHub Actions.
 
-Offline lessons demonstrating how AI applications fail and how basic software controls reduce risk.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg" />
+    <img src="assets/telemetry-light.svg" alt="Security codebase language distribution and latest repository pushes" width="100%" />
+  </picture>
+</div>
 
-| Lab | Concept |
+## Labs & starter toolkits
+
+- [**cyber_projects**](https://github.com/SonataOfSin/cyber_projects) — Seven standalone Python CLI utilities for SHA-256 file integrity baselines, auth log review, secret scanning, Unix permission checks, HTTP security headers, password entropy signals, and URL triage.
+- **Offline AI security labs** — Six focused Python repositories exploring trust boundaries, retrieval provenance, tool sandboxing, and unsafe output rendering without external API keys.
+
+<details>
+<summary><strong>Browse all 6 AI security labs</strong></summary>
+
+| Lab | Security concept |
 |---|---|
-| [**ai-prompt-injection-playground**](https://github.com/SonataOfSin/ai-prompt-injection-playground) | Treating retrieved text as untrusted data across trust boundaries. |
-| [**ai-red-team-mini-harness**](https://github.com/SonataOfSin/ai-red-team-mini-harness) | YAML-driven repeatable security checks against a mock AI adapter. |
-| [**agent-permission-sandbox**](https://github.com/SonataOfSin/agent-permission-sandbox) | Allowlists and explicit approval gates for simulated agent tool calls. |
-| [**rag-poisoning-lab**](https://github.com/SonataOfSin/rag-poisoning-lab) | Document trust labels and provenance filtering in retrieval pipelines. |
-| [**llm-output-safety-checker**](https://github.com/SonataOfSin/llm-output-safety-checker) | Flagging unsafe output patterns and enforcing HTML escaping. |
-| [**synthetic-data-leak-detector**](https://github.com/SonataOfSin/synthetic-data-leak-detector) | Catching planted canary values in local model output text. |
+| [ai-prompt-injection-playground](https://github.com/SonataOfSin/ai-prompt-injection-playground) | Separating system instructions from untrusted retrieved text. |
+| [ai-red-team-mini-harness](https://github.com/SonataOfSin/ai-red-team-mini-harness) | Repeatable YAML evaluation suites against a local mock model adapter. |
+| [agent-permission-sandbox](https://github.com/SonataOfSin/agent-permission-sandbox) | Allowlists and explicit approval checks around simulated agent tool calls. |
+| [rag-poisoning-lab](https://github.com/SonataOfSin/rag-poisoning-lab) | Source provenance labels and trust-filtered context assembly in RAG. |
+| [llm-output-safety-checker](https://github.com/SonataOfSin/llm-output-safety-checker) | Catching risky execution patterns and escaping untrusted HTML output. |
+| [synthetic-data-leak-detector](https://github.com/SonataOfSin/synthetic-data-leak-detector) | Planting and detecting synthetic canary strings in model responses. |
 
----
+</details>
 
-## Toolkit
-
-| Area | Technologies |
-|---|---|
-| **Languages** | `Python` · `Rust` · `QML` · `TypeScript` · `Bash` |
-| **Security** | `PCAP / IDS` · `ChaCha20-Poly1305` · `JWT / OAuth 2.0` · `Secret Scanning` · `AI Red Teaming` |
-| **Systems & Tooling** | `Linux` · `Wayland` · `Hyprland` · `GTK4` · `FastAPI` · `GitHub Actions` · `Git` |
-
----
-
-## Recently updated
-
-Refreshed weekly by GitHub Actions (Wednesdays 10:00 Tbilisi time).
+<details>
+<summary><strong>Recently updated public repositories</strong> (auto-refreshed Wednesdays 10:00 Tbilisi time)</summary>
 
 <!-- RECENT-PROJECTS:START -->
 | Repository | Description | Updated |
 |---|---|---|
-| [omacleaner](https://github.com/SonataOfSin/omacleaner) | Linux maintenance utility with storage analysis, safe cleanup, and defensive checks for Omarchy 4 | 2026-12-20 |
-| [omarchy-clipguard](https://github.com/SonataOfSin/omarchy-clipguard) | Offline Wayland clipboard secret-leak guard, verified auto-scrub countdown bar widget, and ephemeral runtime vault for Omarchy 4 | 2026-12-20 |
-| [ferrite-vault](https://github.com/SonataOfSin/ferrite-vault) | Authenticated file encryption vault in Rust implementing RFC 8439 ChaCha20-Poly1305 AEAD and PBKDF2-HMAC-SHA256 | 2026-12-18 |
-| [jwt-oauth-auditor](https://github.com/SonataOfSin/jwt-oauth-auditor) | Offline JWT and OAuth 2.0 security auditor for algorithm confusion, claim validation gaps, and PKCE flow checks | 2026-12-18 |
-| [wirewatch-ids](https://github.com/SonataOfSin/wirewatch-ids) | Zero-dependency Rust packet inspection and DNS tunneling detection engine for offline PCAP captures | 2026-12-18 |
+| [jwt-oauth-auditor](https://github.com/SonataOfSin/jwt-oauth-auditor) | Offline JWT and OAuth 2.0 security auditor for algorithm confusion, claim validation gaps, and PKCE flow checks | 2026-12-20 |
+| [pcap-beacon-hunter](https://github.com/SonataOfSin/pcap-beacon-hunter) | Binary PCAP parser and network anomaly detector for port scans, ARP spoofing, and periodic C2 beaconing | 2026-12-20 |
+| [ferrite-vault](https://github.com/SonataOfSin/ferrite-vault) | Authenticated file encryption vault in Rust implementing RFC 8439 ChaCha20-Poly1305 AEAD and PBKDF2-HMAC-SHA256 | 2026-12-20 |
+| [wirewatch-ids](https://github.com/SonataOfSin/wirewatch-ids) | Zero-dependency Rust packet inspection and DNS tunneling detection engine for offline PCAP captures | 2026-12-20 |
+| [recipe-assistant](https://github.com/SonataOfSin/recipe-assistant) | Python recipe assistant backend with Docker packaging and CI pipeline | 2026-12-20 |
 
-*Last refreshed: 2026-12-20 12:39 UTC.*
+*Last refreshed: 2026-12-20 12:52 UTC.*
 <!-- RECENT-PROJECTS:END -->
+
+</details>
 
 ---
 
-<div align="center">
-
-[Portfolio](https://sonataofsin.github.io/Portfolio/) · [ClipGuard on Omarchy Plugins](https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard) · [GitHub Repositories](https://github.com/SonataOfSin?tab=repositories)
-
-<br />
-
-*Understand the signal. Check the context. Fix the cause.*
-
-</div>
+<p align="center">
+  <a href="https://sonataofsin.github.io/Portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://omarchyplugins.com/plugin.html?id=io.github.sonataofsin.clipguard">ClipGuard on Omarchy Plugins</a> &nbsp;·&nbsp;
+  <a href="https://github.com/SonataOfSin?tab=repositories">All Repositories</a>
+  <br />
+  <sub><em>Understand the signal. Check the context. Fix the cause.</em></sub>
+</p>

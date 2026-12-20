@@ -1,84 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
-  <title id="title">Nika Chigladze (@SonataOfSin) — Defensive Security, Linux, Applied Cryptography</title>
-  <desc id="desc">Warm charcoal editorial banner with subtle geometric grid and muted network traces.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Nika Chigladze (@SonataOfSin) — Cybersecurity Engineering Student</title>
+  <desc id="heroDesc">Local-first Linux security tools, packet analyzers, and RFC-verified cryptography in Rust and Python.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1d1b1e"/>
-      <stop offset="55%" stop-color="#272427"/>
-      <stop offset="100%" stop-color="#352f2e"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="84%" cy="34%" r="48%">
-      <stop offset="0%" stop-color="#c5aaa2" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#1d1b1e" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#e7e0d9" stroke-opacity="0.06" stroke-width="1"/>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#efeae4" fill-opacity="0.035"/>
     </pattern>
-    <linearGradient id="traceMain" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#a8958e" stop-opacity="0.08"/>
-      <stop offset="60%" stop-color="#c5aaa2" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#f0ece7" stop-opacity="0.72"/>
+    <linearGradient id="pulseLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a373" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#d4a373" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6ea388" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#f0ece7"/>
-      <stop offset="100%" stop-color="#a8958e"/>
-    </linearGradient>
+    <style>
+      @keyframes sweep {
+        0% { stroke-dashoffset: 440; }
+        100% { stroke-dashoffset: -440; }
+      }
+      @keyframes ledPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.38; }
+      }
+      @keyframes lineReveal {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .trace-sweep {
+        stroke-dasharray: 96 344;
+        animation: sweep 6.5s linear infinite;
+      }
+      .live-led {
+        animation: ledPulse 2.8s ease-in-out infinite;
+      }
+      .t-row-1 { animation: lineReveal 0.45s ease-out 0.1s both; }
+      .t-row-2 { animation: lineReveal 0.45s ease-out 0.25s both; }
+      .t-row-3 { animation: lineReveal 0.45s ease-out 0.4s both; }
+      .t-row-4 { animation: lineReveal 0.45s ease-out 0.55s both; }
+      @media (prefers-reduced-motion: reduce) {
+        .trace-sweep, .live-led, .t-row-1, .t-row-2, .t-row-3, .t-row-4 {
+          animation: none !important;
+        }
+      }
+    </style>
   </defs>
 
-  <!-- Base container -->
-  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="280" rx="20" fill="url(#glow)"/>
-  <rect width="1200" height="280" rx="20" fill="url(#grid)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="19.5" fill="none" stroke="#e7e0d9" stroke-opacity="0.10" stroke-width="1.5"/>
+  <!-- Main card frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="282.5" rx="16" fill="#151417" stroke="#2e2a30" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="1197" height="281" rx="15" fill="url(#dotGrid)"/>
 
-  <!-- Network trace artwork (right side) -->
-  <g fill="none">
-    <path d="M680 0v62h104v48h96v-28h118v58h202" stroke="url(#traceMain)" stroke-width="1.8"/>
-    <path d="M748 280v-48h88v-38h128v32h138v-24h98" stroke="url(#traceMain)" stroke-width="1.6" stroke-opacity="0.75"/>
-    <path d="M902 0v34h42v12h34" stroke="#c5b3ac" stroke-opacity="0.22" stroke-width="1.4"/>
-    <path d="M998 280v-32h68v-22h134" stroke="#c5b3ac" stroke-opacity="0.24" stroke-width="1.4"/>
-    <path d="M880 110h0" stroke="#f0ece7"/>
-    <!-- Subtle concentric target rings around focal node -->
-    <circle cx="998" cy="140" r="22" stroke="#c5aaa2" stroke-opacity="0.22" stroke-width="1"/>
-    <circle cx="998" cy="140" r="42" stroke="#c5aaa2" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 5"/>
-  </g>
+  <!-- Left accent bar -->
+  <rect x="0.75" y="44" width="3.5" height="196" rx="1.75" fill="#d4a373"/>
 
-  <!-- Network nodes -->
-  <g fill="#e7e0d9">
-    <circle cx="680" cy="62" r="3" opacity="0.55"/>
-    <circle cx="784" cy="110" r="3.5" opacity="0.7"/>
-    <circle cx="880" cy="82" r="3.5" opacity="0.8"/>
-    <circle cx="998" cy="140" r="5" fill="#f0ece7"/>
-    <circle cx="748" cy="232" r="3" opacity="0.5"/>
-    <circle cx="836" cy="194" r="3" opacity="0.6"/>
-    <circle cx="964" cy="226" r="3.5" opacity="0.7"/>
-    <circle cx="1102" cy="202" r="3" opacity="0.6"/>
-    <circle cx="902" cy="34" r="2.8" opacity="0.45"/>
-  </g>
+  <!-- Status line -->
+  <circle class="live-led" cx="55" cy="48" r="4" fill="#6ea388"/>
+  <text x="68" y="52" fill="#a39a93" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">ClipGuard verified on Omarchy Plugins  ·  Tbilisi, Georgia</text>
 
-  <!-- Left editorial accent bar -->
-  <rect x="64" y="54" width="4" height="172" rx="2" fill="url(#accentBar)"/>
+  <!-- Identity -->
+  <text x="48" y="102" fill="#efeae4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Nika Chigladze</text>
+  <text x="330" y="101" fill="#d4a373" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="500">@SonataOfSin</text>
 
-  <!-- Eyebrow pill -->
-  <text x="90" y="79" fill="#b8a7a0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3.2">SONATAOFSIN  /  SECURITY ENGINEERING</text>
+  <!-- Thesis -->
+  <text x="48" y="146" fill="#efeae4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Cybersecurity engineering student building local-first Linux tools,</text>
+  <text x="48" y="172" fill="#a39a93" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">packet inspection engines, and RFC-verified crypto in Rust and Python.</text>
 
-  <!-- Live status badge on top-right -->
-  <g transform="translate(976, 22)">
-    <rect x="0" y="0" width="198" height="28" rx="14" fill="#1d1b1e" fill-opacity="0.96" stroke="#e7e0d9" stroke-opacity="0.16" stroke-width="1"/>
-    <circle cx="16" cy="14" r="3.5" fill="#6ea388"/>
-    <text x="28" y="18" fill="#d9d1ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">CLIPGUARD · VERIFIED</text>
-  </g>
+  <!-- Focus chips -->
+  <rect x="48.0" y="220" width="52.4" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="74.2" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">Rust</text><rect x="108.4" y="220" width="67.6" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="142.2" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">Python</text><rect x="184.0" y="220" width="136.0" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="252.0" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">Linux &amp; Wayland</text><rect x="328.0" y="220" width="151.2" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="403.6" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">Packet Inspection</text><rect x="487.2" y="220" width="98.0" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="536.2" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">RFC Crypto</text><rect x="593.2" y="220" width="105.6" height="26" rx="6" fill="#211e24" stroke="#2e2a30" stroke-width="1"/><text x="646.0" y="237" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" text-anchor="middle">AI Security</text>
 
-  <!-- Main headline -->
-  <text x="90" y="138" fill="#f0ece7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="40" font-weight="700" letter-spacing="0.5">DEFEND · BUILD · LEARN</text>
+  <!-- Right inspection console -->
+  <g transform="translate(716, 30)">
+    <rect x="0" y="0" width="444" height="224" rx="11" fill="#100f12" stroke="#2e2a30" stroke-width="1.25"/>
+    <!-- Console top bar -->
+    <rect x="1" y="1" width="442" height="34" rx="10" fill="#1d1b20"/>
+    <line x1="0" y1="35" x2="444" y2="35" stroke="#2e2a30" stroke-width="1"/>
+    <circle cx="18" cy="18" r="3.5" fill="#6e6660"/>
+    <circle cx="30" cy="18" r="3.5" fill="#6e6660"/>
+    <circle cx="42" cy="18" r="3.5" fill="#6ea388"/>
+    <text x="60" y="22" fill="#a39a93" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">local-telemetry  ·  offline</text>
+    <text x="426" y="22" fill="#6ea388" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">4 checks ok</text>
 
-  <!-- Subtitle -->
-  <text x="92" y="176" fill="#cfc6be" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Defensive Security  ·  Linux  ·  Applied Cryptography</text>
+    <!-- Animated signal sweep along divider -->
+    <line x1="8" y1="35" x2="436" y2="35" stroke="url(#pulseLine)" stroke-width="2" class="trace-sweep"/>
 
-  <!-- Terminal prompt footer -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
-    <text x="92" y="218" fill="#c5aaa2">$ whoami</text>
-    <text x="172" y="218" fill="#9a8f8a">→</text>
-    <text x="194" y="218" fill="#e7e0d9">cybersecurity student building local-first tools &amp; safe labs</text>
+    <!-- Telemetry rows -->
+    <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+      <g class="t-row-1" transform="translate(18, 66)">
+        <text x="0" y="0" fill="#d4a373">wirewatch</text>
+        <text x="88" y="0" fill="#a39a93">UDP/53  H=4.57b/c</text>
+        <rect x="304" y="-13" width="104" height="19" rx="4" fill="#192620"/>
+        <text x="356" y="0" fill="#6ea388" font-size="11" text-anchor="middle">DNS_TUNNEL</text>
+      </g>
+
+      <g class="t-row-2" transform="translate(18, 104)">
+        <text x="0" y="0" fill="#d4a373">ferrite</text>
+        <text x="88" y="0" fill="#a39a93">RFC8439 41B-AAD</text>
+        <rect x="304" y="-13" width="104" height="19" rx="4" fill="#192620"/>
+        <text x="356" y="0" fill="#6ea388" font-size="11" text-anchor="middle">TAG_VALID</text>
+      </g>
+
+      <g class="t-row-3" transform="translate(18, 142)">
+        <text x="0" y="0" fill="#6fa8dc">pcap-hunt</text>
+        <text x="88" y="0" fill="#a39a93">dt=29.8s CV=0.037</text>
+        <rect x="304" y="-13" width="104" height="19" rx="4" fill="#192620"/>
+        <text x="356" y="0" fill="#6ea388" font-size="11" text-anchor="middle">C2_BEACON</text>
+      </g>
+
+      <g class="t-row-4" transform="translate(18, 180)">
+        <text x="0" y="0" fill="#6fa8dc">clipguard</text>
+        <text x="88" y="0" fill="#a39a93">Wayland ghp_..9a2f</text>
+        <rect x="304" y="-13" width="104" height="19" rx="4" fill="#192620"/>
+        <text x="356" y="0" fill="#6ea388" font-size="11" text-anchor="middle">SCRUB_OK</text>
+      </g>
+    </g>
+
+    <line x1="18" y1="198" x2="426" y2="198" stroke="#242126" stroke-width="1"/>
+    <text x="18" y="213" fill="#6e6660" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">$ understand the signal · check the context · fix the cause</text>
   </g>
 </svg>
