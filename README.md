@@ -74,13 +74,13 @@ Self-hosted language breakdown and security push feed refreshed weekly via GitHu
 <!-- RECENT-PROJECTS:START -->
 | Repository | Description | Updated |
 |---|---|---|
+| [primecargeo-web](https://github.com/SonataOfSin/primecargeo-web) | PrimeCarGeo — Luxury Mercedes-Benz Chauffeur & Airport Transfers in Georgia | 2026-12-22 |
+| [trade](https://github.com/SonataOfSin/trade) | trade | 2026-12-22 |
 | [jwt-oauth-auditor](https://github.com/SonataOfSin/jwt-oauth-auditor) | Offline JWT and OAuth 2.0 security auditor for algorithm confusion, claim validation gaps, and PKCE flow checks | 2026-12-20 |
 | [pcap-beacon-hunter](https://github.com/SonataOfSin/pcap-beacon-hunter) | Binary PCAP parser and network anomaly detector for port scans, ARP spoofing, and periodic C2 beaconing | 2026-12-20 |
 | [ferrite-vault](https://github.com/SonataOfSin/ferrite-vault) | Authenticated file encryption vault in Rust implementing RFC 8439 ChaCha20-Poly1305 AEAD and PBKDF2-HMAC-SHA256 | 2026-12-20 |
-| [wirewatch-ids](https://github.com/SonataOfSin/wirewatch-ids) | Zero-dependency Rust packet inspection and DNS tunneling detection engine for offline PCAP captures | 2026-12-20 |
-| [recipe-assistant](https://github.com/SonataOfSin/recipe-assistant) | Python recipe assistant backend with Docker packaging and CI pipeline | 2026-12-20 |
 
-*Last refreshed: 2026-12-20 12:52 UTC.*
+*Last refreshed: 2026-12-23 13:15 UTC.*
 <!-- RECENT-PROJECTS:END -->
 
 </details>
